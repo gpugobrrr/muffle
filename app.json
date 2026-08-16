@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Muffle Voice",
+    "slug": "muffle-voice",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "supportsTablet": false,
+      "userInterfaceStyle": "dark"
+    },
+    "android": {
+      "package": "com.muffle.voice",
+      "userInterfaceStyle": "dark"
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#000000",
+      "barStyle": "light-content"
+    }
+  }
+}
